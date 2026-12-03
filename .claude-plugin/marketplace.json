@@ -1,5 +1,6 @@
 {
   "name": "claude-desktop-mod-session-id",
+  "description": "A Claude Code mod that shows the session ID beside the prompt and copies it with a click",
   "owner": { "name": "getogrand" },
   "plugins": [{ "name": "session-id", "source": "./" }]
 }
