@@ -1,1 +1,1 @@
-{ "name": "session-id", "version": "0.1.0", "description": "Show the session ID beside the prompt and copy it with a click" }
+{ "name": "session-id", "version": "0.2.0", "description": "Show the session ID beside the prompt and copy it with a click" }

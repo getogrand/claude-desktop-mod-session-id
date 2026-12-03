@@ -2,8 +2,7 @@
 
 A Claude Code mod (terminal and Desktop) that shows the current session ID beside the prompt.
 
-- Click the session ID chip to copy the ID to the clipboard.
-- The `/session-id` command opens a pane with the session ID and a Copy button.
+Click the session ID chip to copy the ID to the clipboard.
 
 ## Install
 
