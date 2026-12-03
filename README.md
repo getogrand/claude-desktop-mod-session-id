@@ -4,6 +4,8 @@ A Claude Code mod (terminal and Desktop) that shows the current session ID besid
 
 Click the session ID chip to copy the ID to the clipboard.
 
+![The session ID chip beside the prompt in the Claude Desktop app](docs/screenshot.png)
+
 ## Install
 
 At the prompt of a terminal session:
